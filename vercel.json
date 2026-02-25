@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/medtech-assessment", "destination": "/medtech-assessment/index.html" }
+  ]
+}
