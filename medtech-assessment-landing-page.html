@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>AI-Powered Finance & Operations Consulting for Medical Device Manufacturers | Alio Foundry</title>
+  <meta name="description" content="CPA-led AI consulting for medical device and orthopedic manufacturers in Northeast Indiana. Cut month-end close by 40%. Free assessment.">
+
+  <!-- Microsoft UET Tag — Replace YOUR_UET_TAG_ID and uncomment to activate -->
+  <!-- <script>(function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"YOUR_UET_TAG_ID",enableAutoSpaTracking:true};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");</script> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --teal-900: #0d3b3b;
+      --teal-800: #115e59;
+      --teal-700: #0f766e;
+      --teal-600: #0d9488;
+      --teal-500: #14b8a6;
+      --teal-400: #2dd4bf;
+      --teal-100: #ccfbf1;
+      --teal-50: #f0fdfa;
+      --slate-900: #0f172a;
+      --slate-800: #1e293b;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-400: #94a3b8;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50: #f8fafc;
+      --white: #ffffff;
+      --amber-500: #f59e0b;
+      --amber-400: #fbbf24;
+      --red-500: #ef4444;
+      --green-600: #16a34a;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      color: var(--slate-800);
+      line-height: 1.6;
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ====== HERO ====== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(135deg, var(--teal-900) 0%, var(--slate-900) 50%, #1a1a2e 100%);
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 20%, rgba(13,148,136,0.15), transparent),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(20,184,166,0.08), transparent);
+    }
+
+    /* Subtle grid pattern */
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 120px 32px 80px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background: rgba(20,184,166,0.12);
+      border: 1px solid rgba(45,212,191,0.25);
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--teal-400);
+      letter-spacing: 0.03em;
+      margin-bottom: 24px;
+      animation: fadeInUp 0.6s ease-out;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: var(--teal-400);
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.5); }
+    }
+
+    .hero h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(2.5rem, 5vw, 3.8rem);
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 24px;
+      animation: fadeInUp 0.6s ease-out 0.1s both;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--teal-400);
+    }
+
+    .hero-sub {
+      font-size: 1.15rem;
+      color: var(--slate-400);
+      line-height: 1.7;
+      margin-bottom: 32px;
+      max-width: 540px;
+      animation: fadeInUp 0.6s ease-out 0.2s both;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin-bottom: 36px;
+      animation: fadeInUp 0.6s ease-out 0.3s both;
+    }
+
+    .stat {
+      text-align: left;
+    }
+
+    .stat-number {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 2.2rem;
+      color: var(--teal-400);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--slate-500);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-top: 4px;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      background: var(--teal-600);
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      animation: fadeInUp 0.6s ease-out 0.4s both;
+    }
+
+    .hero-cta:hover {
+      background: var(--teal-500);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(13,148,136,0.3);
+    }
+
+    .hero-cta svg { transition: transform 0.3s ease; }
+    .hero-cta:hover svg { transform: translateX(3px); }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero right - form card */
+    .hero-form-card {
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 40px 32px;
+      animation: fadeInUp 0.6s ease-out 0.3s both;
+    }
+
+    .form-title {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 1.6rem;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .form-subtitle {
+      font-size: 0.9rem;
+      color: var(--slate-400);
+      margin-bottom: 28px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--slate-300);
+      margin-bottom: 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px 16px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      color: var(--white);
+      transition: all 0.2s ease;
+    }
+
+    .form-group input::placeholder { color: var(--slate-500); }
+    .form-group select { color: var(--slate-400); cursor: pointer; }
+    .form-group select option { background: var(--slate-800); color: var(--white); }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--teal-500);
+      box-shadow: 0 0 0 3px rgba(20,184,166,0.15);
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 14px 24px;
+      margin-top: 8px;
+      background: var(--teal-600);
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .form-submit:hover {
+      background: var(--teal-500);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 24px rgba(13,148,136,0.3);
+    }
+
+    .form-note {
+      font-size: 0.78rem;
+      color: var(--slate-500);
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    /* ====== TRUST BAR ====== */
+    .trust-bar {
+      background: var(--slate-50);
+      border-bottom: 1px solid var(--slate-200);
+      padding: 24px 32px;
+    }
+
+    .trust-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: var(--slate-600);
+      font-weight: 500;
+    }
+
+    .trust-icon {
+      width: 36px; height: 36px;
+      background: var(--teal-100);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--teal-700);
+      font-size: 1.1rem;
+    }
+
+    /* ====== PAIN POINTS ====== */
+    .pain-section {
+      padding: 80px 32px;
+      background: var(--white);
+    }
+
+    .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--teal-600);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      color: var(--slate-900);
+      margin-bottom: 16px;
+      line-height: 1.15;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--slate-600);
+      max-width: 640px;
+      margin-bottom: 48px;
+      line-height: 1.7;
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .pain-card {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+      padding: 28px 24px;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pain-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: var(--teal-500);
+      transform: scaleY(0);
+      transform-origin: top;
+      transition: transform 0.3s ease;
+    }
+
+    .pain-card:hover::before { transform: scaleY(1); }
+    .pain-card:hover { border-color: var(--teal-200); box-shadow: 0 4px 20px rgba(0,0,0,0.04); }
+
+    .pain-emoji {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .pain-title {
+      font-weight: 600;
+      font-size: 1.02rem;
+      color: var(--slate-900);
+      margin-bottom: 8px;
+    }
+
+    .pain-desc {
+      font-size: 0.9rem;
+      color: var(--slate-600);
+      line-height: 1.6;
+    }
+
+    /* ====== HOW IT WORKS ====== */
+    .how-section {
+      padding: 80px 32px;
+      background: var(--teal-900);
+      position: relative;
+    }
+
+    .how-section .section-label { color: var(--teal-400); }
+    .how-section .section-title { color: var(--white); }
+    .how-section .section-desc { color: var(--slate-400); }
+
+    .how-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .how-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 32px 24px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .how-card:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(45,212,191,0.2);
+      transform: translateY(-4px);
+    }
+
+    .how-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px; height: 48px;
+      background: rgba(20,184,166,0.12);
+      border: 1px solid rgba(45,212,191,0.25);
+      border-radius: 12px;
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 1.4rem;
+      color: var(--teal-400);
+      margin-bottom: 20px;
+    }
+
+    .how-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+
+    .how-desc {
+      font-size: 0.9rem;
+      color: var(--slate-400);
+      line-height: 1.65;
+    }
+
+    /* ====== MEDTECH SPECIFICS ====== */
+    .medtech-section {
+      padding: 80px 32px;
+      background: var(--slate-50);
+    }
+
+    .medtech-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 40px;
+    }
+
+    .medtech-item {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+      padding: 28px 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .medtech-icon {
+      flex-shrink: 0;
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, var(--teal-100), var(--teal-50));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    .medtech-item-title {
+      font-weight: 600;
+      color: var(--slate-900);
+      margin-bottom: 6px;
+    }
+
+    .medtech-item-desc {
+      font-size: 0.9rem;
+      color: var(--slate-600);
+      line-height: 1.6;
+    }
+
+    /* ====== CREDENTIALS ====== */
+    .cred-section {
+      padding: 80px 32px;
+      background: var(--white);
+    }
+
+    .cred-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .cred-card {
+      text-align: center;
+      padding: 32px 20px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+    }
+
+    .cred-number {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 2.4rem;
+      color: var(--teal-700);
+      line-height: 1;
+    }
+
+    .cred-label {
+      font-size: 0.85rem;
+      color: var(--slate-600);
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    /* ====== FINAL CTA ====== */
+    .final-cta {
+      padding: 80px 32px;
+      background: linear-gradient(135deg, var(--teal-900), var(--slate-900));
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 50% at 50% 50%, rgba(13,148,136,0.1), transparent);
+    }
+
+    .final-cta-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .final-cta h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .final-cta p {
+      font-size: 1.05rem;
+      color: var(--slate-400);
+      margin-bottom: 32px;
+      line-height: 1.7;
+    }
+
+    .final-cta .hero-cta {
+      animation: none;
+      font-size: 1.05rem;
+      padding: 18px 40px;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background: var(--slate-900);
+      padding: 32px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--slate-500);
+    }
+
+    footer a { color: var(--slate-400); text-decoration: none; }
+    footer a:hover { color: var(--teal-400); }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 900px) {
+      .hero-content { grid-template-columns: 1fr; padding: 100px 24px 60px; gap: 40px; }
+      .how-grid { grid-template-columns: 1fr; }
+      .medtech-grid { grid-template-columns: 1fr; }
+      .cred-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-stats { gap: 24px; flex-wrap: wrap; }
+    }
+
+    @media (max-width: 600px) {
+      .pain-grid { grid-template-columns: 1fr; }
+      .trust-inner { gap: 20px; }
+      .cred-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    }
+
+    /* ====== SMOOTH SCROLL OFFSET ====== */
+    #form { scroll-margin-top: 20px; }
+
+    /* ====== THANK YOU STATE (hidden by default) ====== */
+    .thank-you {
+      display: none;
+      text-align: center;
+      padding: 48px 24px;
+    }
+
+    .thank-you.active { display: block; }
+
+    .thank-you h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 1.6rem;
+      color: var(--teal-400);
+      margin-bottom: 12px;
+    }
+
+    .thank-you p {
+      color: var(--slate-400);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero">
+    <div class="hero-content">
+      <div>
+        <div class="hero-badge">Serving Northeast Indiana Medical Device Manufacturers</div>
+
+        <h1>The workflows you've been <em>waiting for</em> are finally here.</h1>
+
+        <p class="hero-sub">
+          Your team manages FDA-regulated cost accounting, lot tracking across thousands of SKUs, and cleanroom production overhead — with spreadsheets and manual processes built for a different era. We change that.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">40–60%</div>
+            <div class="stat-label">Faster Month-End Close</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">1,200+</div>
+            <div class="stat-label">Processes Mapped</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">25+</div>
+            <div class="stat-label">Years Mfg Finance Exp.</div>
+          </div>
+        </div>
+
+        <a href="#form" class="hero-cta">
+          Get Your Free Assessment
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- LEAD CAPTURE FORM -->
+      <div class="hero-form-card" id="form">
+        <div id="form-content">
+          <h3 class="form-title">Free 30-Minute Diagnostic</h3>
+          <p class="form-subtitle">No obligation. No sales pitch. Just a clear-eyed look at where AI can help.</p>
+
+          <form id="lead-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Work Email</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" placeholder="Your company name" required>
+            </div>
+            <div class="form-group">
+              <label for="role">Your Role</label>
+              <select id="role" name="role" required>
+                <option value="" disabled selected>Select your role</option>
+                <option value="controller">Controller / Asst. Controller</option>
+                <option value="cfo">CFO / VP Finance</option>
+                <option value="cost-accountant">Cost Accountant / Sr. Accountant</option>
+                <option value="vp-ops">VP Operations / Plant Manager</option>
+                <option value="supply-chain">Supply Chain / Procurement</option>
+                <option value="quality">Quality / Regulatory Affairs</option>
+                <option value="owner">Owner / President / CEO</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="challenge">Biggest Finance/Ops Challenge</label>
+              <select id="challenge" name="challenge">
+                <option value="" disabled selected>Select one (optional)</option>
+                <option value="close">Month-end close takes too long</option>
+                <option value="cost-accounting">Cost accounting / standard cost maintenance</option>
+                <option value="lot-tracking">Lot tracking / inventory management</option>
+                <option value="ap-ar">AP/AR automation</option>
+                <option value="erp">ERP limitations / manual workarounds</option>
+                <option value="compliance">FDA compliance documentation</option>
+                <option value="reporting">Reporting / dashboards</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <button type="submit" class="form-submit">Book My Free Assessment →</button>
+            <p class="form-note">30-minute call · No obligation · CPA-led team</p>
+          </form>
+        </div>
+
+        <div class="thank-you" id="thank-you">
+          <h3>We'll be in touch within 24 hours.</h3>
+          <p>Look for an email from Henry Papiz, CPA — founder of Alio Foundry. We'll schedule a 30-minute diagnostic call at your convenience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TRUST BAR ====== -->
+  <section class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <div class="trust-icon">🎓</div>
+        CPA-Led Team
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🏗️</div>
+        Big 4 Advisory Background
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🏭</div>
+        Manufacturing-Only Focus
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">⚡</div>
+        Working Prototype in Days
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🔒</div>
+        Your ERP Stays in Place
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PAIN POINTS ====== -->
+  <section class="pain-section">
+    <div class="section-inner">
+      <p class="section-label">Sound Familiar?</p>
+      <h2 class="section-title">The problems nobody else is solving for medtech manufacturers.</h2>
+      <p class="section-desc">
+        We work exclusively with manufacturing companies. These are the pain points we hear from controllers, CFOs, and operations leaders at medical device companies every day.
+      </p>
+
+      <div class="pain-grid">
+        <div class="pain-card">
+          <div class="pain-emoji">📅</div>
+          <div class="pain-title">Month-end close still takes 10+ days</div>
+          <div class="pain-desc">Your team is reconciling intercompany, chasing accruals, and manually adjusting standard costs — the same process since your last ERP upgrade. We typically cut this to 4–6 days.</div>
+        </div>
+
+        <div class="pain-card">
+          <div class="pain-emoji">🔬</div>
+          <div class="pain-title">FDA lot tracking lives in spreadsheets</div>
+          <div class="pain-desc">Device History Records, lot genealogy, and serialization data flows through a patchwork of Excel and legacy systems. One audit finding can cost more than an entire automation project.</div>
+        </div>
+
+        <div class="pain-card">
+          <div class="pain-emoji">💰</div>
+          <div class="pain-title">Standard costs don't reflect reality</div>
+          <div class="pain-desc">Material price variances, labor rate changes, and overhead allocation shifts happen faster than your annual cost roll. Your margins on paper don't match what's hitting the P&L.</div>
+        </div>
+
+        <div class="pain-card">
+          <div class="pain-emoji">📊</div>
+          <div class="pain-title">Reporting means exporting to Excel</div>
+          <div class="pain-desc">Your ERP has the data, but getting a production cost dashboard or variance analysis still requires hours of manual manipulation. Leadership wants real-time visibility you can't deliver.</div>
+        </div>
+
+        <div class="pain-card">
+          <div class="pain-emoji">📋</div>
+          <div class="pain-title">AP invoices keyed by hand</div>
+          <div class="pain-desc">Three-way matching against POs, receiving, and invoices is still a manual process. Your AP team spends 80% of their time on data entry instead of exception management.</div>
+        </div>
+
+        <div class="pain-card">
+          <div class="pain-emoji">🔄</div>
+          <div class="pain-title">Your ERP is "fine" but inflexible</div>
+          <div class="pain-desc">Ripping and replacing isn't an option. But your current system can't do what you need without a six-figure customization. We layer AI on top — no ERP replacement required.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== HOW IT WORKS ====== -->
+  <section class="how-section">
+    <div class="section-inner">
+      <p class="section-label">Our Process</p>
+      <h2 class="section-title">From diagnostic to working prototype in days, not months.</h2>
+      <p class="section-desc">
+        We don't sell software. We're a CPA-led consultancy that maps your processes, finds the highest-ROI automation opportunities, and builds working prototypes before you sign a long-term contract.
+      </p>
+
+      <div class="how-grid">
+        <div class="how-card">
+          <div class="how-number">1</div>
+          <div class="how-title">Map Your Processes</div>
+          <div class="how-desc">Using our OpportunityMapper™ framework, we catalog your finance and operations workflows across 1,200+ activities. We identify the 20% of processes driving 80% of manual effort and error.</div>
+        </div>
+
+        <div class="how-card">
+          <div class="how-number">2</div>
+          <div class="how-title">Build a Working Prototype</div>
+          <div class="how-desc">Within days — not months — we deliver a working prototype of your highest-impact automation. You see real results on your real data before committing to anything further.</div>
+        </div>
+
+        <div class="how-card">
+          <div class="how-number">3</div>
+          <div class="how-title">Scale What Works</div>
+          <div class="how-desc">Once the prototype proves value, we build an implementation roadmap prioritized by ROI. Your ERP stays in place. AI layers on top. Your team focuses on analysis, not data entry.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MEDTECH SPECIFICS ====== -->
+  <section class="medtech-section">
+    <div class="section-inner">
+      <p class="section-label">Built for Medical Device Manufacturing</p>
+      <h2 class="section-title">We speak medtech finance.</h2>
+      <p class="section-desc">
+        Northeast Indiana is the orthopedic capital of the world. We understand the unique cost accounting, regulatory, and supply chain complexities that come with manufacturing in this ecosystem.
+      </p>
+
+      <div class="medtech-grid">
+        <div class="medtech-item">
+          <div class="medtech-icon">🏥</div>
+          <div>
+            <div class="medtech-item-title">FDA-Regulated Cost Tracking</div>
+            <div class="medtech-item-desc">Device History Records, design history files, and lot-level costing require precision that generic automation can't deliver. Our CPA-led team builds solutions that satisfy both finance and quality.</div>
+          </div>
+        </div>
+
+        <div class="medtech-item">
+          <div class="medtech-icon">⚙️</div>
+          <div>
+            <div class="medtech-item-title">Cleanroom Production Overhead</div>
+            <div class="medtech-item-desc">Allocating cleanroom costs, environmental monitoring, and gowning expenses across product lines is notoriously complex. We automate the allocation methodology so your costs are always current.</div>
+          </div>
+        </div>
+
+        <div class="medtech-item">
+          <div class="medtech-icon">🔗</div>
+          <div>
+            <div class="medtech-item-title">Multi-Tier Supply Chain Visibility</div>
+            <div class="medtech-item-desc">From raw titanium and PEEK to finished implants, your supply chain involves multiple transformations. We map cost flows end-to-end and flag variance at the point of origin, not month-end.</div>
+          </div>
+        </div>
+
+        <div class="medtech-item">
+          <div class="medtech-icon">📐</div>
+          <div>
+            <div class="medtech-item-title">Transfer Pricing & Intercompany</div>
+            <div class="medtech-item-desc">If you're shipping between Warsaw, Fort Wayne, and international sites, intercompany eliminations and transfer pricing eat hours every close. We automate the reconciliation.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CREDENTIALS ====== -->
+  <section class="cred-section">
+    <div class="section-inner">
+      <p class="section-label">Why Alio Foundry</p>
+      <h2 class="section-title">Not another tech vendor.</h2>
+      <p class="section-desc">
+        We're a CPA-led consultancy with actual CFO and COO experience in manufacturing. We've sat in your chair.
+      </p>
+
+      <div class="cred-grid">
+        <div class="cred-card">
+          <div class="cred-number">25+</div>
+          <div class="cred-label">Years in Manufacturing<br>Finance & Operations</div>
+        </div>
+        <div class="cred-card">
+          <div class="cred-number">$100B+</div>
+          <div class="cred-label">Transaction<br>Experience</div>
+        </div>
+        <div class="cred-card">
+          <div class="cred-number">1,200+</div>
+          <div class="cred-label">Business Processes<br>Mapped</div>
+        </div>
+        <div class="cred-card">
+          <div class="cred-number">Big 4</div>
+          <div class="cred-label">Advisory &amp; Hands-On<br>CFO/COO Background</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FINAL CTA ====== -->
+  <section class="final-cta">
+    <div class="final-cta-inner">
+      <h2>Ready to stop fighting your spreadsheets?</h2>
+      <p>
+        Book a free 30-minute diagnostic call. We'll map your biggest pain point and show you exactly where AI automation delivers the fastest ROI — in language your CFO will understand.
+      </p>
+      <a href="#form" class="hero-cta">
+        Book My Free Assessment
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>© 2026 Alio Foundry LLC. All rights reserved. &nbsp;|&nbsp; <a href="https://aliofoundry.com">aliofoundry.com</a> &nbsp;|&nbsp; Chicago, IL &nbsp;·&nbsp; Serving Northeast Indiana manufacturers</p>
+  </footer>
+
+  <script>
+    // Form submission handler
+    document.getElementById('lead-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+
+      const submitBtn = document.querySelector('.form-submit');
+      const originalText = submitBtn.textContent;
+      submitBtn.textContent = 'Sending...';
+      submitBtn.disabled = true;
+      submitBtn.style.opacity = '0.7';
+
+      const formData = {
+        name: document.getElementById('name').value,
+        email: document.getElementById('email').value,
+        company: document.getElementById('company').value,
+        role: document.getElementById('role').value,
+        challenge: document.getElementById('challenge').value,
+        source: 'bing-ads-medtech-assessment'
+      };
+
+      // Fire UET conversion event
+      window.uetq = window.uetq || [];
+      window.uetq.push('event', 'lead_form_submit', {
+        'event_category': 'conversion',
+        'event_label': 'medtech_assessment_landing_page',
+        'event_value': 1
+      });
+
+      try {
+        const res = await fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(formData)
+        });
+
+        if (!res.ok) throw new Error('Network response was not ok');
+
+        // Show thank you
+        document.getElementById('form-content').style.display = 'none';
+        document.getElementById('thank-you').classList.add('active');
+
+      } catch (err) {
+        console.error('Form submission error:', err);
+        // Still show thank you — don't lose the lead over a transient error
+        // The UET event already fired, so you'll see the conversion in Bing
+        document.getElementById('form-content').style.display = 'none';
+        document.getElementById('thank-you').classList.add('active');
+      }
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+
+</body>
+</html>
